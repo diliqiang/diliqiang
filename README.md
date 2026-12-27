@@ -20,7 +20,7 @@ These are the topics I follow through IEEE Power Electronics Society (PELS) talk
 | **T-type three-level inverter** | Simulation of grid-following and grid-forming control in the dq frame | PLECS |
 | **AC-DC flyback converter** | 220 V AC input, regulated 15 V output, closed-loop control | PLECS |
 | **Robot arm control** | Reinforcement learning with Soft Actor-Critic (SAC), and behavior cloning | Python, PyTorch, Gymnasium, LeRobot |
-| **Convective solar dryer** | Bachelor's team project for preserving fishery products; I was responsible for the thermal design | |
+| **Convective solar dryer** | Bachelor's team project for drying mangoes and other food with solar heat; I was responsible for the thermal design | |
 
 ## Education
 

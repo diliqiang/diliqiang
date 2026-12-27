@@ -29,4 +29,4 @@ These are the topics I follow through IEEE Power Electronics Society (PELS) talk
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/jean-rodolphe-diligent-6a84951b4)
+[LinkedIn](https://www.linkedin.com/in/jean-rodolphe-diligent)

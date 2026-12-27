@@ -4,7 +4,14 @@ Master's student in Electrical Engineering at Yuan Ze University, Taiwan. I work
 
 ## Interests
 
-Electric vehicles (EV) · Data centers · Smart grid integration · Renewable energy · Semiconductors
+These are the topics I follow through IEEE Power Electronics Society (PELS) talks. See my [certificates](https://diliqiang.github.io/cv/#certificates).
+
+- **Power semiconductors:** SiC and GaN devices, design rules, immersion cooling
+- **Electric vehicles (EV):** charging technology, powertrain efficiency
+- **Data centers:** solid-state transformers for AI data centers
+- **Smart grid integration:** grid-forming loads, impact of EV charging on power grids
+- **Renewable energy:** energy conversion for a sustainable future
+- **Power converters:** high-density converters, high-frequency wireless power transfer
 
 ## Projects
 

@@ -2,6 +2,10 @@
 
 Master's student in Electrical Engineering at Yuan Ze University, Taiwan. I work on **power electronics converters** and **intelligent control** in the Power Electronics Conversion and Microgrid Lab.
 
+## Interests
+
+Electric vehicles (EV) · Data centers · Smart grid integration · Renewable energy
+
 ## Projects
 
 | Project | What it is | Tools |

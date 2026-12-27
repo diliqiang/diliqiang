@@ -4,7 +4,7 @@ Master's student in Electrical Engineering at Yuan Ze University, Taiwan. I work
 
 ## Interests
 
-Electric vehicles (EV) · Data centers · Smart grid integration · Renewable energy
+Electric vehicles (EV) · Data centers · Smart grid integration · Renewable energy · Semiconductors
 
 ## Projects
 
